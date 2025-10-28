@@ -5,7 +5,7 @@
 To write a program to train the classifier for Heart Disease Predictions
 ###  Algorithm: 
 
-Algorithm: Random Forest Classifier
+Algorithm:
 
 1.Start
 
